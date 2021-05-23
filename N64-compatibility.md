@@ -12,9 +12,8 @@ Mario Party
 
 ## Results
 
-**best** if both performance and quality combined are good
-
-_okay_ if either performance or quality are good (but not combined)
+**best** if both performance and quality combined are good<br/>
+_okay_ if either performance or quality are good (but not combined)<br/>
 
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
@@ -25,9 +24,9 @@ _okay_ if either performance or quality are good (but not combined)
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 
-&#185; 
-&#178;
-&#179; res 1024x768
-&#8308; res 1024x768
-&#8309; res 640x480
-&#8310; res 320x240
+&#185; <br/>
+&#178; <br/>
+&#179; res 1024x768<br/>
+&#8308; res 1024x768<br/>
+&#8309; res 640x480<br/>
+&#8310; res 320x240<br/>
