@@ -2,7 +2,7 @@
 
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
-| lr-fbneo-md | 23 May 2021 via source | |
+| lr-fbneo | 23 May 2021 via source | |
 | lr-genesis-plus-gx | 23 May 2021 via source | |
 | lr-picodrive | 23 May 2021 via source | |
 
@@ -14,6 +14,6 @@ _okay_ if either performance or quality are good (but not both)<br/>
 &#178; Load Shader Preset epx.glsl in RetroArch<br/>
 &#179; Load Shader Preset epx.glsl in RetroArch<br/>
 
-| Game  | lr-fbneo-md &#185; | lr-genesis-plus-gx &#178; | lr-picodrive &#179; |
+| Game  | lr-fbneo (md) &#185; | lr-genesis-plus-gx &#178; | lr-picodrive &#179; |
 | ----- | -------------------- | -------------------- | ---------------- |
 | Sonic | | **best** | |
