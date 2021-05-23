@@ -1,5 +1,7 @@
 ## Emulators Tested
 
+[Official RetroPie Docs](https://retropie.org.uk/docs/Mega-Drive-Genesis)
+
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
 | lr-fbneo | 23 May 2021 via source | |
