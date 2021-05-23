@@ -13,6 +13,7 @@ Mario Party
 ## Results
 
 **best** if performance and quality both good
+
 **good** if either performance or quality are good (but not both)
 
 | Game  | lr-mupen64plus-next | lr-mupen64plus | mupen64plus-gles2n64 | mupen64plus-gles2rice | mupen64plus-GLideN64-highres | mupen64plus-GLideN64 |
