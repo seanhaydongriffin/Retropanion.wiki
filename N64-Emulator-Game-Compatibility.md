@@ -9,7 +9,7 @@
 ## Game Results
 
 **best** if both performance and quality combined are good<br/>
-_okay_ if either performance or quality are good (but not combined)<br/>
+_okay_ if either performance or quality are good (but not both)<br/>
 &#185; res 640x480 (with Native Resolution Factor 2x in RetroArch, saved and game restarted)<br/>
 &#178; res 640x480<br/>
 &#179; res 1024x768 (with matching window width=1024 and window height=768 in gles2n64.conf)<br/>
