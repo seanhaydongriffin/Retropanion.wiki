@@ -1,6 +1,6 @@
 ## Emulators Tested
 
-[Official RetroPie Docs page](https://retropie.org.uk/docs/Super-Nintendo-Entertainment-System)
+[Official RetroPie Docs](https://retropie.org.uk/docs/Super-Nintendo-Entertainment-System)
 
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
