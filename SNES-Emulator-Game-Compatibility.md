@@ -2,9 +2,9 @@
 
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
-| lr-snes9x2005 | ? | |
-| lr-snes9x2010 | ? | |
-| lr-snes9x | ? | |
+| lr-snes9x2005 | 23 May 2021 via source | |
+| lr-snes9x2010 | 23 May 2021 via source | |
+| lr-snes9x | 23 May 2021 via source | |
 
 ## Game Results
 
