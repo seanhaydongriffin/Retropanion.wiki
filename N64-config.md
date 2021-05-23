@@ -8,7 +8,7 @@ Mario Party
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
 | Mario Kart 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | ----------------- | 
 | Mario Party | Content Cell | -------------- | -------------------- | players hidden on map |  | -------------------- |
-| Mario Party 2 | Content Cell | -------------- | screen 1/4 size | players hidden on map | players hidden on map | good | 
+| Mario Party 2 | Content Cell | too slow | screen 1/4 size | players hidden on map | players hidden on map | good | 
 | Pilot Wings 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
