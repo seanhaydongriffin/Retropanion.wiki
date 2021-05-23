@@ -8,7 +8,7 @@
 
 ## Game Results
 
-**best** if both performance and quality combined are good<br/>
+"**best**" if both performance and quality combined are good<br/>
 "good" if either performance or quality are good (but not both)<br/>
 &#185; res 640x480 (with Native Resolution Factor 2x in RetroArch, saved and game restarted)<br/>
 &#178; res 640x480<br/>
