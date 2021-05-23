@@ -1,7 +1,3 @@
-Welcome to the Seans-Scraper wiki!
-
-Mario Party
-
 ## Emulators Tested
 
 | Emulator | Build | Notes |
@@ -10,7 +6,7 @@ Mario Party
 | lr-mupen64plus | 23 May 2021 via source | |
 | mupen64plus | 23 May 2021 via source | players invisible in Mario Party in prior builds |
 
-## Results
+## Game Results
 
 **best** if both performance and quality combined are good<br/>
 _okay_ if either performance or quality are good (but not combined)<br/>
