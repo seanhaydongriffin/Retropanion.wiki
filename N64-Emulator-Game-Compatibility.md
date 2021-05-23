@@ -22,7 +22,7 @@ _okay_ if either performance or quality are good (but not combined)<br/>
 | Mario Kart 64 | | | | **best** | | | 
 | Mario Party | | | | **best** | okay, slower | |
 | Mario Party 2 | _okay, slow_ | slow, bad controls | bad player positioning | bad player positioning | **best** | _okay, low-res_ | 
-| Mario Tennis 64 | | | bad player positioning | bad background and effects | | | 
+| Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Star Fox 64 | | | | **best** | | |
 | Super Mario 64 | | | **best** | good | | |
