@@ -2,7 +2,7 @@ Welcome to the Seans-Scraper wiki!
 
 Mario Party
 
-## Emulator Versions Tested
+## Emulators Tested
 
 | Emulator | Build |
 | -------- | ------|
