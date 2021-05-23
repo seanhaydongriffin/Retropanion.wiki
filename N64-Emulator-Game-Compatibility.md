@@ -9,7 +9,7 @@
 ## Game Results
 
 **best** if both performance and quality combined are good<br/>
-_good_ if either performance or quality are good (but not both)<br/>
+"good" if either performance or quality are good (but not both)<br/>
 &#185; res 640x480 (with Native Resolution Factor 2x in RetroArch, saved and game restarted)<br/>
 &#178; res 640x480<br/>
 &#179; res 1024x768 (with matching window width=1024 and window height=768 in gles2n64.conf)<br/>
@@ -20,8 +20,8 @@ _good_ if either performance or quality are good (but not both)<br/>
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
 | Mario Kart 64 | | | | **best** | | | 
-| Mario Party | | | | **best** | _good_, slower | |
-| Mario Party 2 | _good, slow_ | slow, bad controls | bad player positioning | bad player positioning | **best** | _good, low-res_ | 
+| Mario Party | | | | **best** | good, slower | |
+| Mario Party 2 | good, slow | slow, bad controls | bad player positioning | bad player positioning | **best** | good, low-res | 
 | Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Star Fox 64 | | | | **best** | | |
