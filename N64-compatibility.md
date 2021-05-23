@@ -4,11 +4,11 @@ Mario Party
 
 ## Emulators Tested
 
-| Emulator | Build |
-| -------- | ------|
-| lr-mupen64plus-next | 23 May 2021 via source |
-| lr-mupen64plus | 23 May 2021 via source |
-| mupen64plus | 23 May 2021 via source |
+| Emulator | Build | Notes |
+| -------- | ------| ----- |
+| lr-mupen64plus-next | 23 May 2021 via source | players invisible in Mario Party in prior builds |
+| lr-mupen64plus | 23 May 2021 via source | |
+| mupen64plus | 23 May 2021 via source | players invisible in Mario Party in prior builds |
 
 ## Results
 
