@@ -20,7 +20,7 @@ _okay_ if either performance or quality are good (but not combined)
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
 | Mario Kart 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | ----------------- | 
 | Mario Party | Content Cell | -------------- | -------------------- | **best** &#185; | okay, slower | -------------------- |
-| Mario Party 2 | _okay, low-res_ | too slow, bad controls | players incorrect on map | players incorrect on map | **best** &#185; | _okay, low-res_ | 
+| Mario Party 2 | _okay, slow_ | too slow, bad controls | players incorrect on map | players incorrect on map | **best** &#185; | _okay, low-res_ | 
 | Pilot Wings 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
