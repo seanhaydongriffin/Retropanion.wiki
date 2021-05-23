@@ -25,4 +25,4 @@ _okay_ if either performance or quality are good (but not combined)
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 
-&#185; if installed from source built 23 May 2021 (previous builds may hide players on the map)
+&#185; background stitching poor
