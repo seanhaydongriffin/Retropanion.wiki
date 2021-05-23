@@ -19,10 +19,10 @@ _okay_ if either performance or quality are good (but not combined)<br/>
 
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
-| Mario Kart 64 | Content Cell | | | **best** | | | 
-| Mario Party | Content Cell | | | **best** | okay, slower | |
+| Mario Kart 64 | | | | **best** | | | 
+| Mario Party | | | | **best** | okay, slower | |
 | Mario Party 2 | _okay, slow_ | too slow, bad controls | players incorrect on map | players incorrect on map | **best** | _okay, low-res_ | 
-| Pilot Wings 64 | Content Cell | | | good | | |
-| Star Fox 64 | Content Cell | | | good | | |
-| Super Mario 64 | Content Cell | | | good | | |
+| Pilot Wings 64 | | | | good | | |
+| Star Fox 64 | | | | good | | |
+| Super Mario 64 | | | | good | | |
 
