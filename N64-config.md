@@ -12,3 +12,5 @@ Mario Party
 | Pilot Wings 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
+
+&#185; if installed from source built 23 May 2021 (previous builds may hide players on the map)
