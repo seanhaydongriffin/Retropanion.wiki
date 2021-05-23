@@ -8,8 +8,8 @@
 
 ## Game Results
 
-**best** if both performance and quality combined are good<br/>
-_okay_ if either performance or quality are good (but not both)<br/>
+"**best**" if both performance and quality combined are good<br/>
+"good" if either performance or quality are good (but not both)<br/>
 &#185; Load Shader Preset epx.glsl in RetroArch<br/>
 &#178; Load Shader Preset epx.glsl in RetroArch<br/>
 &#179; Load Shader Preset epx.glsl in RetroArch<br/>
