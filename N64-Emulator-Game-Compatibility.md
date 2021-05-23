@@ -1,5 +1,7 @@
 ## Emulators Tested
 
+[Official RetroPie Docs](https://retropie.org.uk/docs/Nintendo-64)
+
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
 | lr-mupen64plus-next | 23 May 2021 via source | players invisible in Mario Party in prior builds |
