@@ -24,5 +24,5 @@ _okay_ if either performance or quality are good (but not combined)<br/>
 | Mario Party 2 | _okay, slow_ | slow, bad controls | bad player map location | bad player map location | **best** | _okay, low-res_ | 
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Star Fox 64 | | | | **best** | | |
-| Super Mario 64 | | | | good | | |
+| Super Mario 64 | | | **best** | good | | |
 
