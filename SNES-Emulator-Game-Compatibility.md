@@ -1,5 +1,7 @@
 ## Emulators Tested
 
+[Official RetroPie Docs page](https://retropie.org.uk/docs/Super-Nintendo-Entertainment-System)
+
 | Emulator | Build | Notes |
 | -------- | ------| ----- |
 | lr-snes9x2005 | 23 May 2021 via source | |
