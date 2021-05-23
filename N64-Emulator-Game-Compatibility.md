@@ -25,4 +25,4 @@ _okay_ if either performance or quality are good (but not combined)<br/>
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Star Fox 64 | | | | **best** | | |
 | Super Mario 64 | | | **best** | good | | |
-| Super Smash Bros | | | | bad player positioning | | |
+| Super Smash Bros | | | eyes missing | bad player positioning | | |
