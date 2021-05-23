@@ -25,4 +25,9 @@ _okay_ if either performance or quality are good (but not combined)
 | Star Fox 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 | Super Mario 64 | Content Cell | -------------- | -------------------- | good | ---------------------------- | -------------------- |
 
-&#185; background stitching poor
+&#185; 
+&#178;
+&#179; res 1024x768
+&#8308; res 1024x768
+&#8309; res 640x480
+&#8310; res 320x240
