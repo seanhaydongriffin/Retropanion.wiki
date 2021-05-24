@@ -22,12 +22,31 @@
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
 | Banjo-Kazooie | | | | | | |
+| Banjo-Tooie | | | | | | |
+| Battletanx | | | | | | |
+| Chopper Attack | | | | | | |
+| Diddy Kong Racing | | | | | | |
+| Dr Mario 64 | | | | | | |
+| Gauntlet Legends | | | | | | |
+| Kirby 64 | | | | | | |
 | Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
 | Mario Kart 64 | | | | **best** | | | 
 | Mario Party | | | | **best** | good, slower | |
 | Mario Party 2 | good, slow | slow, bad controls | bad player positioning | bad player positioning | **best** | good, low-res | 
 | Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
+| Mischief Makers | | | | | | |
+| Paper Mario | | | | | | |
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
+| Pokemon Snap | | | | | | |
+| Puzzle Bobble 64 | | | | | | |
+| Ridge Racer 64 | | | | | | |
+| Snow Speeder | | | | | | |
+| Space Invaders | | | | | | |
 | Star Fox 64 | | | | **best** | | |
+| Star Twins | | | | | | |
+| Stunt Racer 64 | | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
+| Virtual Chess 64 | | | | | | |
+| Wave Race 64 | | | | | | |
+| Yoshi's Story | | | | | | |
