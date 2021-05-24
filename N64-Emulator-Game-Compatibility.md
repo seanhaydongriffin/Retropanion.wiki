@@ -21,7 +21,7 @@
 
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
-| Mario Golf | bad crashes | | bad background and effects | bad background and effects | bad crashes | bad crashes |
+| Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
 | Mario Kart 64 | | | | **best** | | | 
 | Mario Party | | | | **best** | good, slower | |
 | Mario Party 2 | good, slow | slow, bad controls | bad player positioning | bad player positioning | **best** | good, low-res | 
