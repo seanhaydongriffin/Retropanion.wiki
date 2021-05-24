@@ -21,7 +21,7 @@
 
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
-| Banjo-Kazooie | | | | | | |
+| Banjo-Kazooie | | | | **best** | | |
 | Banjo-Tooie | | | | | | |
 | Battletanx | | | | | | |
 | Chopper Attack | | | | | | |
