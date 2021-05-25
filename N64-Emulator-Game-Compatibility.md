@@ -39,7 +39,7 @@
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Pokemon Snap | | | | | | |
 | Puzzle Bobble 64 | | | | | | |
-| Ridge Racer 64 | | | | | | |
+| Ridge Racer 64 | | | bad | bad background | | |
 | Snow Speeder | | | | | | |
 | Space Invaders | | | | | | |
 | Star Fox 64 | | | | **best** | | |
