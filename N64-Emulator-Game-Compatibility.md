@@ -26,7 +26,7 @@
 | Battletanx | | | **best** | good | good, slow | |
 | Chopper Attack | | | bad | good | **best** | |
 | Diddy Kong Racing | | | **best** | good | | |
-| Dr Mario 64 | | | | | | |
+| Dr Mario 64 | **best** | | bad | bad | good | |
 | Gauntlet Legends | | | | | | |
 | Kirby 64 | | | | | | |
 | Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
