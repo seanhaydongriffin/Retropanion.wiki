@@ -23,7 +23,7 @@
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
 | Banjo-Kazooie | | | | **best** | | |
 | Banjo-Tooie | | | slow | **best** | slow | |
-| Battletanx | | | **best** | good | | |
+| Battletanx | | | **best** | good | good, slow | |
 | Chopper Attack | | | | | | |
 | Diddy Kong Racing | | | | | | |
 | Dr Mario 64 | | | | | | |
