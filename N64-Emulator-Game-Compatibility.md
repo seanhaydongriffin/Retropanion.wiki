@@ -25,7 +25,7 @@
 | Banjo-Tooie | | | slow | **best** | slow | |
 | Battletanx | | | **best** | good | good, slow | |
 | Chopper Attack | | | bad | good | **best** | |
-| Diddy Kong Racing | | | | | | |
+| Diddy Kong Racing | | | **best** | good | | |
 | Dr Mario 64 | | | | | | |
 | Gauntlet Legends | | | | | | |
 | Kirby 64 | | | | | | |
