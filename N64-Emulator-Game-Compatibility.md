@@ -27,7 +27,7 @@
 | Chopper Attack | | | bad | good | **best** | |
 | Diddy Kong Racing | | | **best** | good | | |
 | Dr Mario 64 | **best** | | bad | bad | good | |
-| Gauntlet Legends | | | bad | bad, crashes | | |
+| Gauntlet Legends | **best** | | bad | bad, crashes | | |
 | Kirby 64 | | | | | | |
 | Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
 | Mario Kart 64 | | | | **best** | | | 
