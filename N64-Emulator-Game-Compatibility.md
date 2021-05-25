@@ -35,7 +35,7 @@
 | Mario Party 2 | good, slow | slow, bad controls | bad player positioning | bad player positioning | **best** | good, low-res | 
 | Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
 | Mischief Makers | | | **best** | bad background and effects | | |
-| Paper Mario | | | | | | |
+| Paper Mario | | | bad background and effects | bad background and effects | **best** | |
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Pokemon Snap | | | | | | |
 | Puzzle Bobble 64 | | | | | | |
