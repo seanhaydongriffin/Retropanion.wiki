@@ -47,6 +47,6 @@
 | Stunt Racer 64 | **best** | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
-| Virtual Chess 64 | | | | | | |
+| Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | | | |
 | Yoshi's Story | | | | | | |
