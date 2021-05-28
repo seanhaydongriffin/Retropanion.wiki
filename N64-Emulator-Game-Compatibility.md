@@ -40,7 +40,7 @@
 | Pokemon Snap | | | **best** | | | |
 | Puzzle Bobble 64 | | | | | **best** | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
-| Snow Speeder | | | **best** | | | |
+| Snow Speeder | | | | **best** | | |
 | Space Invaders | | | | | | |
 | Star Fox 64 | | | | **best** | | |
 | Star Twins | | | | | | |
