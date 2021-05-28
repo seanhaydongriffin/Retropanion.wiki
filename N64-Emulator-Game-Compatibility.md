@@ -48,5 +48,5 @@
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
 | Virtual Chess 64 | | | | | | **best** |
-| Wave Race 64 | | | | | | |
+| Wave Race 64 | | | | **best** | | |
 | Yoshi's Story | | | | | | |
