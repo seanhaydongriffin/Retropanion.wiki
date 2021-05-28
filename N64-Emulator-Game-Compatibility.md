@@ -37,7 +37,7 @@
 | Mischief Makers | | | **best** | bad background and effects | | |
 | Paper Mario | **best** | | bad background and effects | bad background and effects | good, slow | |
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
-| Pokemon Snap | | | | | | |
+| Pokemon Snap | | | **best** | | | |
 | Puzzle Bobble 64 | | | | | | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Snow Speeder | | | | | | |
