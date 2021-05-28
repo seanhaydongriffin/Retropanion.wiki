@@ -38,7 +38,7 @@
 | Paper Mario | **best** | | bad background and effects | bad background and effects | good, slow | |
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
 | Pokemon Snap | | | **best** | | | |
-| Puzzle Bobble 64 | | | | | | |
+| Puzzle Bobble 64 | | | | | **best** | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Snow Speeder | | | | | | |
 | Space Invaders | | | | | | |
