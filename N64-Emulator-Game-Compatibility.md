@@ -44,7 +44,7 @@
 | Space Invaders | **best** | | | | | |
 | Star Fox 64 | | | | **best** | | |
 | Star Twins | **best** | | | | | |
-| Stunt Racer 64 | | | | | | |
+| Stunt Racer 64 | **best** | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
 | Virtual Chess 64 | | | | | | |
