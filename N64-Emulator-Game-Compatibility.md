@@ -43,7 +43,7 @@
 | Snow Speeder | | | | **best** | | |
 | Space Invaders | **best** | | | | | |
 | Star Fox 64 | | | | **best** | | |
-| Star Twins | | | | | | |
+| Star Twins | **best** | | | | | |
 | Stunt Racer 64 | | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
