@@ -50,4 +50,4 @@
 | Super Smash Bros | slow | | eyes missing | bad player positioning | **best** | |
 | Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | **best** | | |
-| Yoshi's Story | **best** | | | | | |
+| Yoshi's Story | slow | | bad background and effects | **best** | slow | |
