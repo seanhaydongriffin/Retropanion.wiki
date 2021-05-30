@@ -12,7 +12,7 @@
 
 "**best**" if both performance and quality combined are good<br/>
 "good" if either performance or quality are good (but not both)<br/>
-&#185; res 640x480; Native Resolution Factor 2x in RetroArch, saved and game restarted<br/>
+&#185; res 1280x720; Native Resolution Factor 2x in RetroArch, saved and game restarted<br/>
 &#178; res 640x480<br/>
 &#179; res 1024x768; window width=1024 and window height=768 in gles2n64.conf<br/>
 &#8308; res 1024x768<br/>
