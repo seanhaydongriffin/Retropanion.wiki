@@ -46,7 +46,7 @@
 | Star Twins | **best** | | | | | |
 | Stunt Racer 64 | **best** | | | | | |
 | Super Mario 64 | | | **best** | good | | |
-| Super Smash Bros | **best** | | eyes missing | bad player positioning | good | |
+| Super Smash Bros | slow | | eyes missing | bad player positioning | **best** | |
 | Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | **best** | | |
 | Yoshi's Story | **best** | | | | | |
