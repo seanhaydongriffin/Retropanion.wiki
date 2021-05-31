@@ -30,14 +30,17 @@
 | Bust-A-Move 99 | | | | | **best** | |
 | Centre Court Tennis Europe | | | | | **best** | |
 | Chopper Attack | | | bad | good | **best** | |
+| Destruction Derby 64 | | | | | **best** | |
 | Diddy Kong Racing | | | **best** | good | | |
 | Dr Mario 64 | **best** | | bad | bad | good | |
 | Gauntlet Legends | **best** | | bad | bad, crashes | | |
 | Kirby 64 | **best** | | bad background | | | |
+| Lego Racers | | | | | **best** | |
 | Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
 | Mario Kart 64 | | | | **best** | | | 
 | Mario Party | | | | **best** | good, slower | |
 | Mario Party 2 | good, slow | slow, bad controls | bad player positioning | bad player positioning | **best** | good, low-res | 
+| Mario Party 3 | | | | | **best** | |
 | Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
 | Mischief Makers | | | **best** | bad background and effects | | |
 | Monopoly | | | | | **best** | |
