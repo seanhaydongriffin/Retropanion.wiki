@@ -50,7 +50,7 @@
 | Puzzle Bobble 64 | | | | | **best** | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Snow Speeder | | | | **best** | | |
-| Space Invaders | **best** | | | | | |
+| Space Invaders | | | | | **best** | |
 | Star Fox 64 | | | | **best** | | |
 | Star Twins | **best** | | | | | |
 | Stunt Racer 64 | **best** | | | | | |
