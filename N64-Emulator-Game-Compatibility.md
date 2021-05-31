@@ -25,6 +25,10 @@
 | Banjo-Kazooie | | | | **best** | | |
 | Banjo-Tooie | | | slow | **best** | slow | |
 | Battletanx | | | **best** | good | good, slow | |
+| Bomberman 64 | **best** | | | | | |
+| Bust-A-Move 2 Arcade Edition | | | **best** | | | |
+| Bust-A-Move 99 | | | | | **best** | |
+| Centre Court Tennis Europe | | | | | **best** | |
 | Chopper Attack | | | bad | good | **best** | |
 | Diddy Kong Racing | | | **best** | good | | |
 | Dr Mario 64 | **best** | | bad | bad | good | |
