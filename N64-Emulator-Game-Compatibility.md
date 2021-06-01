@@ -43,6 +43,7 @@
 | Mario Party 3 | | | | | **best** | |
 | Mario Tennis 64 | slow | | bad player positioning | bad background and effects | **best** | | 
 | Mischief Makers | | | **best** | bad background and effects | | |
+| Micro Machines 64 Turbo | | | | **best** | | |
 | Monopoly | | | | | **best** | |
 | N64 Controller Test | | | | **best** | | | 
 | Paper Mario | **best** | | bad background and effects | bad background and effects | good, slow | |
