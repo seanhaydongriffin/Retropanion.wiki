@@ -54,7 +54,7 @@
 | Pokemon Snap | | | **best** | | | |
 | Puzzle Bobble 64 | | | | | **best** | |
 | Rampage World Tour | | | **best** | | | |
-| Rayman 2 | | **best** | | | | |
+| Rayman 2 | **best** | | | | | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Snow Speeder | | | | **best** | | |
 | Space Invaders | | | | | **best** | |
