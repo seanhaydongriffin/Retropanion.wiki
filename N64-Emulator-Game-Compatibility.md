@@ -46,6 +46,8 @@
 | Micro Machines 64 Turbo | | | | **best** | | |
 | Monopoly | | | | | **best** | |
 | Monster Truck Madness 64 | | | **best** | | | |
+| Mystical Ninja | | | **best** | | | |
+| Mystical Ninja 2 | | | **best** | | | |
 | N64 Controller Test | | | | **best** | | | 
 | Paper Mario | **best** | | bad background and effects | bad background and effects | good, slow | |
 | Pilot Wings 64 | | | bad player shadow | **best** | slow | |
