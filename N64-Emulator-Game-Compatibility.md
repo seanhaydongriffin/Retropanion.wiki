@@ -56,6 +56,7 @@
 | Rampage - World Tour | | | **best** | | | |
 | Rayman 2 - The Great Escape | **best** | | | | | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
+| Road Rash 64 | | | **best** | | | |
 | Snow Speeder | | | | **best** | | |
 | Space Invaders | | | | | **best** | |
 | Star Fox 64 | | | | **best** | | |
