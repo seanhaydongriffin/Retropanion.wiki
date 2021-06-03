@@ -60,12 +60,25 @@
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Road Rash 64 | | | | | **best** | |
 | Snow Speeder | | | | **best** | | |
+| Snowboard Kids | | | | **best** | | |
+| Snowboard Kids 2 | | | | **best** | | |
 | Space Invaders | | | | | **best** | |
+| SpaceStation Silicon Valley | | | | | **best** | |
+| Spider-Man | | | | | **best** | |
 | Star Fox 64 | | | | **best** | | |
 | Star Twins | **best** | | | | | |
+| Star Wars Episode 1 - Battle for Naboo | | | | | **best** | |
+| Star Wars - Rogue Squadron | | | | | **best** | |
 | Stunt Racer 64 | **best** | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | slow | | eyes missing | bad player positioning | **best** | |
+| Tigger's Honey Hunt | | | | | **best** | |
+| Tonic Trouble | | | | | **best** | |
+| Tsumi to Batsu - Hoshi no Keishousha | | | | | **best** | |
+| Vigilante 8 | | | | | **best** | |
+| Vigilante 8 - 2nd Offense | | | | | **best** | |
 | Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | **best** | | |
+| Wipeout 64 | | | | **best** | | |
+| Worms Armageddon | | | | **best** | | |
 | Yoshi's Story | slow | | bad background and effects | **best** | slow | |
