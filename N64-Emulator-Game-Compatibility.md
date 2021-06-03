@@ -59,7 +59,7 @@
 | Rayman 2 - The Great Escape | **best** | | | | | |
 | Ridge Racer 64 | | | bad | bad background | **best** | |
 | Road Rash 64 | | | | | **best** | |
-| Snow Speeder | | | | **best** | | |
+| Snow Speeder | | | | | **best** | |
 | Snowboard Kids | | | **best** | | | |
 | Snowboard Kids 2 | | | **best** | | | |
 | Space Invaders | | | | | **best** | |
