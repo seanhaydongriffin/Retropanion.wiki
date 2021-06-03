@@ -36,6 +36,7 @@
 | Elmo's Letter Adventure | | | bad | good | **best** | |
 | Gauntlet Legends | **best** | | bad | bad, crashes | | |
 | Kirby 64 | **best** | | bad background | | | |
+| Legend of Zelda, The Ocarina of Time | | | **best** | | | |
 | Lego Racers | | | | | **best** | |
 | Mario Golf | bad crashes | bad background | bad background and effects | bad background and effects | bad crashes | bad crashes |
 | Mario Kart 64 | | | | **best** | | | 
