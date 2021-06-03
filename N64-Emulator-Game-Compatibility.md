@@ -33,7 +33,7 @@
 | Destruction Derby 64 | | | | | **best** | |
 | Diddy Kong Racing | | | **best** | good | | |
 | Dr Mario 64 | **best** | | bad | bad | good | |
-| Elmo's Letter Adventure | | | bad | **best** | | |
+| Elmo's Letter Adventure | | | bad | good | **best** | |
 | Gauntlet Legends | **best** | | bad | bad, crashes | | |
 | Kirby 64 | **best** | | bad background | | | |
 | Lego Racers | | | | | **best** | |
