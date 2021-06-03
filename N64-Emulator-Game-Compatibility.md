@@ -74,11 +74,11 @@
 | Super Smash Bros | slow | | eyes missing | bad player positioning | **best** | |
 | Tigger's Honey Hunt | | | **best** | | | |
 | Tonic Trouble | | | | | **best** | |
-| Tsumi to Batsu - Hoshi no Keishousha | | | | | **best** | |
-| Vigilante 8 | | | | | **best** | |
-| Vigilante 8 - 2nd Offense | | | | | **best** | |
+| Tsumi to Batsu - Hoshi no Keishousha | | | **best** | | | |
+| Vigilante 8 | | | | | | **best** |
+| Vigilante 8 - 2nd Offense | | | | | | **best** |
 | Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | **best** | | |
-| Wipeout 64 | | | | **best** | | |
-| Worms Armageddon | | | | **best** | | |
+| Wipeout 64 | | | | | **best** | |
+| Worms Armageddon | | **best** | | | | |
 | Yoshi's Story | slow | | bad background and effects | **best** | slow | |
