@@ -64,7 +64,7 @@
 | Snowboard Kids 2 | | | **best** | | | |
 | Space Invaders | | | | | **best** | |
 | SpaceStation Silicon Valley | | | | | **best** | |
-| Spider-Man | | | | | **best** | |
+| Spider-Man | | | **best** | | | |
 | Star Fox 64 | | | | **best** | | |
 | Star Twins | **best** | | | | | |
 | Star Wars Episode 1 - Battle for Naboo | | | | | **best** | |
