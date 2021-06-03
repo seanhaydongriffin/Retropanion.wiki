@@ -72,7 +72,7 @@
 | Stunt Racer 64 | **best** | | | | | |
 | Super Mario 64 | | | **best** | good | | |
 | Super Smash Bros | slow | | eyes missing | bad player positioning | **best** | |
-| Tigger's Honey Hunt | | | | | **best** | |
+| Tigger's Honey Hunt | | | **best** | | | |
 | Tonic Trouble | | | | | **best** | |
 | Tsumi to Batsu - Hoshi no Keishousha | | | | | **best** | |
 | Vigilante 8 | | | | | **best** | |
