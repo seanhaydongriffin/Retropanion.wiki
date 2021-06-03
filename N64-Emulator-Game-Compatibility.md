@@ -80,5 +80,5 @@
 | Virtual Chess 64 | | | | | | **best** |
 | Wave Race 64 | | | | **best** | | |
 | Wipeout 64 | | | | | **best** | |
-| Worms Armageddon | | **best** | | | | |
+| Worms Armageddon | **best** | | | | | |
 | Yoshi's Story | slow | | bad background and effects | **best** | slow | |
