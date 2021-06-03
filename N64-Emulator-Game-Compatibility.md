@@ -61,7 +61,7 @@
 | Road Rash 64 | | | | | **best** | |
 | Snow Speeder | | | | **best** | | |
 | Snowboard Kids | | | **best** | | | |
-| Snowboard Kids 2 | | | | **best** | | |
+| Snowboard Kids 2 | | | **best** | | | |
 | Space Invaders | | | | | **best** | |
 | SpaceStation Silicon Valley | | | | | **best** | |
 | Spider-Man | | | | | **best** | |
