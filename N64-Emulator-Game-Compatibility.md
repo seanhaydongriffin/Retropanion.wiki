@@ -2,22 +2,25 @@
 
 [Official RetroPie Docs](https://retropie.org.uk/docs/Nintendo-64)
 
-| Emulator | Build | Notes |
-| -------- | ------| ----- |
-| lr-mupen64plus-next | 23 May 2021 via source | players invisible in Mario Party in prior builds |
-| lr-mupen64plus | 23 May 2021 via source | |
-| mupen64plus | 23 May 2021 via source | players invisible in Mario Party in prior builds |
+| Emulator | Resolution | Build | Notes |
+| -------- | ---------- | ------| ----- |
+| lr-mupen64plus | 640x480 @ 60 Hz | 23 May 2021 via source | |
+| lr-mupen64plus-next | 1280x720 @ 60 Hz | 23 May 2021 via source | players invisible in Mario Party in prior builds |
+| mupen64plus (gles2n64) | 1024x768 @ 60 Hz | 23 May 2021 via source | players invisible in Mario Party in prior builds |
+| mupen64plus (gles2rice) | 1024x768 @ 60 Hz | as above | as above |
+| mupen64plus (GLideN64) | 640x480 @ 60 Hz | as above | as above |
+| mupen64plus (GLideN64-highres) | 640x480 @ 60 Hz | as above | as above |
 
 ## Game Results
 
 "**best**" if both performance and quality combined are good<br/>
 "good" if either performance or quality are good (but not both)<br/>
-&#185; res 1280x720; Native Resolution Factor 2x in RetroArch, saved and game restarted<br/>
-&#178; res 640x480<br/>
-&#179; res 1024x768; window width=1024 and window height=768 in gles2n64.conf<br/>
-&#8308; res 1024x768<br/>
-&#8309; res 640x480<br/>
-&#8310; res 320x240<br/>
+&#185; Native Resolution Factor 2x in RetroArch, saved and game restarted<br/>
+&#178; <br/>
+&#179; window width=1024 and window height=768 in gles2n64.conf<br/>
+&#8308; <br/>
+&#8309; <br/>
+&#8310; actual res is 320x240 (but monitors can't display this low)<br/>
 
 | Game  | lr-mupen64plus-next &#185; | lr-mupen64plus &#178; | mupen64plus (gles2n64) &#179; | mupen64plus (gles2rice) &#8308; | mupen64plus (GLideN64-highres) &#8309; | mupen64plus (GLideN64) &#8310; |
 | ----- | ------------------- | -------------- | -------------------- | --------------------- | ---------------------------- | ----------------- |
