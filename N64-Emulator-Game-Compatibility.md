@@ -11,7 +11,7 @@
 | mupen64plus (GLideN64) | 640x480 @ 60 Hz | as above | as above |
 | mupen64plus (GLideN64-highres) | 640x480 @ 60 Hz | as above | as above |
 
-* default
+\* default
 
 ## Game Results
 
