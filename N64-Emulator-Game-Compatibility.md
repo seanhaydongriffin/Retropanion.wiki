@@ -7,9 +7,11 @@
 | lr-mupen64plus | 640x480 @ 60 Hz | 23 May 2021 via source | |
 | lr-mupen64plus-next | 1280x720 @ 60 Hz | 23 May 2021 via source | players invisible in Mario Party in prior builds |
 | mupen64plus (gles2n64) | 1024x768 @ 60 Hz | 23 May 2021 via source | players invisible in Mario Party in prior builds |
-| mupen64plus (gles2rice) | 1024x768 @ 60 Hz | as above | as above |
+| mupen64plus (gles2rice) * | 1024x768 @ 60 Hz | as above | as above |
 | mupen64plus (GLideN64) | 640x480 @ 60 Hz | as above | as above |
 | mupen64plus (GLideN64-highres) | 640x480 @ 60 Hz | as above | as above |
+
+* default
 
 ## Game Results
 
