@@ -4,7 +4,7 @@
 
 | Emulator | Resolution | Build | Notes |
 | -------- | ---------- | ------| ----- |
-| drastic | 640x480 @ 60 Hz | | |
+| drastic | 1024x768 @ 60 Hz | | |
 | lr-desmume | 640x480 @ 60 Hz | | |
 | lr-desmume2015 * | 1024x768 @ 60 Hz | | |
 
