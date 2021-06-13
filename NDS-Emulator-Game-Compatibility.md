@@ -23,11 +23,11 @@
 
 | Game  | drastic &#185; | lr-desmume &#178; | lr-desmume2015 &#179; |
 | ----- | -------------- | ----------------- | --------------------- |
-| DSCDP_CRUJN6_00 | | | **best** |
-| Elite Beat Agents | | | **best** |
-| Kirby Super Start Ultra | | | **best** |
-| Kirby: Mass Attack | | | **best** |
-| Mario & Luigi: Bowser's Inside Story | | | **best** |
-| Mario Kart DS | | | **best** |
-| New Super Mario Bros. | | | **best** |
-| Sonic Rush | | | **best** |
+| DSCDP_CRUJN6_00 | **best** | | |
+| Elite Beat Agents | **best** | | |
+| Kirby Super Start Ultra | **best** | | |
+| Kirby: Mass Attack | **best** | | |
+| Mario & Luigi: Bowser's Inside Story | **best** | | |
+| Mario Kart DS | **best** | | |
+| New Super Mario Bros. | **best** | | |
+| Sonic Rush | **best** | | |
