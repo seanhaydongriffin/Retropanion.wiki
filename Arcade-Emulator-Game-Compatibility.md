@@ -4,7 +4,7 @@
 
 | Emulator | Resolution | Build | Notes |
 | -------- | ---------- | ------| ----- |
-| lr-fbneo * | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
+| lr-fbneo * | 1024x768 @ 60 Hz | 23 May 2021 via source | |
 | lr-mame2003 | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
 | lr-mame2010 | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
 
