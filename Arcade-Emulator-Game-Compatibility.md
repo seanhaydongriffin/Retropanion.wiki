@@ -4,8 +4,8 @@
 
 | Emulator | Resolution | Build | Notes |
 | -------- | ---------- | ------| ----- |
-| lr-fbneo * | 1024x768 @ 60 Hz | 23 May 2021 via source | |
-| lr-mame2003 | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
+| lr-fbneo * | 640x480 @ 60 Hz | 23 May 2021 via source | |
+| lr-mame2003 | 640x480 @ 60 Hz | 23 May 2021 via source | |
 | lr-mame2010 | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
 
 \* default
@@ -44,6 +44,7 @@
 | ballbros | | **best** | |
 | balonfgt | | | **best** |
 | batman | | **best** | |
+| batmanfr | | **best** | |
 | bbonk | | **best** | |
 | beathead | | **best** | |
 | berzerk | | **best** | |
