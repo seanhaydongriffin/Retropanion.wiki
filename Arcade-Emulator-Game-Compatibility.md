@@ -96,6 +96,7 @@
 | cosmicg | | **best** | |
 | cosmo | | **best** | |
 | cotton2 | | **best** | |
+| cottonbm | | **best** | |
 | countrnb | | **best** | |
 | cshift | | **best** | |
 | cstlevna | | | **best** |
