@@ -213,6 +213,7 @@
 | leprechn | | | **best** |
 | liberate | | **best** | |
 | looping | | **best** | |
+| lrescue | | **best** | |
 | m660 | | **best** | |
 | magerror | | | **best** |
 | magmax | | **best** | |
