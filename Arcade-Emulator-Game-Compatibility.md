@@ -95,6 +95,7 @@
 | cosmica | | **best** | |
 | cosmicg | | **best** | |
 | cosmo | | **best** | |
+| cotton2 | | **best** | |
 | countrnb | | **best** | |
 | cshift | | **best** | |
 | cstlevna | | | **best** |
