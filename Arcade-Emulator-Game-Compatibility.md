@@ -6,7 +6,7 @@
 | -------- | ---------- | ------| ----- |
 | lr-fbneo * | 640x480 @ 60 Hz | 23 May 2021 via source | |
 | lr-mame2003 | 640x480 @ 60 Hz | 23 May 2021 via source | |
-| lr-mame2010 | 1920x1080 @ 60 Hz | 23 May 2021 via source | |
+| lr-mame2010 | 640x480 @ 60 Hz | 23 May 2021 via source | |
 
 \* default
 
