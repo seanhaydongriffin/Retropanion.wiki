@@ -201,6 +201,8 @@
 | kikikai | | **best** | |
 | kikstart | | **best** | |
 | killcom | | | **best** |
+| kinst | | | **best** |
+| kinst2 | | | **best** |
 | klax | | **best** | |
 | kram | | **best** | |
 | krull | | **best** | |
