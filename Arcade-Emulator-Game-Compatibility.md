@@ -102,6 +102,7 @@
 | cstlevna | | | **best** |
 | curvebal | | **best** | |
 | cyberb2p | | **best** | |
+| cyvern | | **best** | |
 | darius2 | | **best** | |
 | dassault | | **best** | |
 | dbldyn | | **best** | |
