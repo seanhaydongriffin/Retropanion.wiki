@@ -368,7 +368,7 @@
 | strkforc | | | **best** |
 | strnskil | | **best** | |
 | supertnk | | **best** | |
-| suprmrio | | | **best** |
+| suprmrio | | **best** | |
 | supxevs | | | **best** |
 | sxevious | | **best** | |
 | tagteam | | **best** | |
