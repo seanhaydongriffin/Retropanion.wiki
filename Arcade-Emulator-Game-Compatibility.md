@@ -260,6 +260,7 @@
 | nitrobal | | | **best** | |
 | nratechu | | | | **best** |
 | nslasher | | | **best** | |
+| numanath | | | **best** | |
 | opaopa | | | | **best** |
 | openice | | | **best** | |
 | ordyne | | | **best** | |
