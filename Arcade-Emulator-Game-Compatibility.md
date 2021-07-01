@@ -22,419 +22,419 @@
 &#8309; <br/>
 &#8310; actual res is 320x240 (but monitors can't display this low)<br/>
 
-| Game  | lr-fbneo &#185; | lr-mame2003 &#178; | lr-mame2010 &#179; |
-| ----- | --------------- | ------------------ | ------------------ |
-| 005 | | | **best** |
-| 10yard85 | | | **best** |
-| 3stooges | | | **best** |
-| 8ballact | | **best** | |
-| 9ballshtc | | | **best** |
-| alpine | | **best** | |
-| arabfgt | | **best** | |
-| archrivl | | **best** | |
-| argus | | **best** | |
-| armora | | **best** | |
-| astdelux | | **best** | |
-| asteroid | | **best** | |
-| astinvad | | **best** | |
-| astrob | | **best** | |
-| astrof | | **best** | |
-| asylum | | **best** | |
-| attckufo | | | **best** |
-| bagmans | | **best** | |
-| ballbros | | **best** | |
-| balonfgt | | | **best** |
-| batman | | **best** | |
-| batmanfr | | **best** | |
-| bbonk | | **best** | |
-| beathead | | **best** | |
-| berzerk | | **best** | |
-| bioatack | | **best** | |
-| blasted | | **best** | |
-| bldwolf | | **best** | |
-| blocken | | **best** | |
-| bloodstm | | **best** | |
-| bnglngby | | | **best** |
-| bombsa | | | **best** |
-| bongo | | | **best** |
-| bonzeadvu | | | **best** |
-| boogwing | | **best** | |
-| boomrang | | **best** | |
-| bootcamp | | **best** | |
-| borench | | **best** | |
-| bosco | | **best** | |
-| boscomd | | **best** | |
-| botanic | | | **best** |
-| brapboys | | | **best** |
-| brapboysj | | | **best** |
-| brutforc | | **best** | |
-| btlecity | | | **best** |
-| btoads | | **best** | |
-| bubblem | | **best** | |
-| bubbles | | **best** | |
-| bubsympu | | **best** | |
-| buckrog | | **best** | |
-| butasan | | **best** | |
-| canyon | | **best** | |
-| carnival | | **best** | |
-| carrera | | | **best** |
-| cbasebal | | **best** | |
-| ccastlej | | **best** | |
-| challeng | | **best** | |
-| champbas | | **best** | |
-| chboxing | | **best** | |
-| cheesech | | **best** | |
-| chinhero | | **best** | |
-| chwrestl | | **best** | |
-| ckong | | **best** | |
-| ckongpt2 | | | **best** |
-| cluclu | | | **best** |
-| colony7 | | **best** | |
-| columns | | **best** | |
-| columns2 | | **best** | |
-| compgolf | | | **best** |
-| cosmica | | **best** | |
-| cosmicg | | **best** | |
-| cosmo | | **best** | |
-| cotton2 | | **best** | |
-| cottonbm | | **best** | |
-| countrnb | | **best** | |
-| cshift | | **best** | |
-| cstlevna | | | **best** |
-| curvebal | | **best** | |
-| cyberb2p | | **best** | |
-| cyvern | | **best** | |
-| darius2 | | **best** | |
-| dassault | | **best** | |
-| dbldyn | | **best** | |
-| ddungeon | | **best** | |
-| deadang | | **best** | |
-| deadconx | | **best** | |
-| defender | | **best** | |
-| demon | | **best** | |
-| denjinmk | | **best** | |
-| depthch | | | **best** |
-| deroon | | | **best** |
-| dogosokj | | **best** | |
-| dokidoki | | | **best** |
-| domino | | **best** | |
-| dominos | | **best** | |
-| downtowj | | **best** | |
-| dragnblz | | **best** | |
-| drakton | | | **best** |
-| drifto94 | | | **best** |
-| drmario | | | **best** |
-| duckhunt | | **best** | |
-| dynamski | | **best** | |
-| elecyoyo | | **best** | |
-| elevator | | **best** | |
-| elim2 | | **best** | |
-| elim4 | | **best** | |
-| emeralda | | **best** | |
-| empcity | | **best** | |
-| enigma2 | | | **best** |
-| eprom | | | **best** |
-| espial | | **best** | |
-| excitebk | | | **best** |
-| exctscc2 | | | **best** |
-| exctsccr | | **best** | |
-| exeriont | | **best** | |
-| exprraid | | **best** | |
-| f1dream | | **best** | |
-| ffightu | | **best** | |
-| fghthistu | | | **best** |
-| fieldday | | **best** | |
-| fishfren | | | **best** |
-| frenzy | | **best** | |
-| fspiderb | | | **best** |
-| ga2 | | **best** | |
-| gaiapols | | **best** | |
-| galaga3m | | **best** | |
-| gigandes | | **best** | |
-| gladiatr | | **best** | |
-| gnbarich | | **best** | |
-| gokuparo | | **best** | |
-| goonies | | | **best** |
-| gorf | | **best** | |
-| gpgolf | | | **best** |
-| gravitar | | **best** | |
-| grescue | | **best** | |
-| grmatch | | | **best** |
-| gsword | | | **best** |
-| gtg | | **best** | |
-| guardian | | | **best** |
-| gunbird2 | | **best** | |
-| gunforc2 | | **best** | |
-| gunforcu | | **best** | |
-| gunnail | | **best** | |
-| hardhat | | | **best** |
-| hardyard | | **best** | |
-| hattrick | | **best** | |
-| heberpop | | **best** | |
-| hero | | | **best** |
-| hiimpact | | **best** | |
-| holo | | **best** | |
-| hoops96 | | **best** | |
-| hstennis | | **best** | |
-| hunchbak | | **best** | |
-| huncholy | | **best** | |
-| hvysmsh | | **best** | |
-| hwrace | | **best** | |
-| hyprdelj | | **best** | |
-| iceclimb | | | **best** |
-| ichir | | | **best** |
-| indytemp | | **best** | |
-| insector | | **best** | |
-| invad2ct | | **best** | |
-| invaddlx | | **best** | |
-| invinco | | **best** | |
-| iqblock | | **best** | |
-| jajamaru | | | **best** |
-| jin | | | **best** |
-| jollyjgr | | | **best** |
-| journey | | | **best** |
-| joust | | **best** | |
-| joust2 | | **best** | |
-| jungleh | | **best** | |
-| kamikcab | | **best** | |
-| kaos | | | **best** |
-| kicknrun | | **best** | |
-| kikikai | | **best** | |
-| kikstart | | **best** | |
-| killcom | | | **best** |
-| kinst | | | **best** |
-| kinst2 | | | **best** |
-| klax | | **best** | |
-| kram | | **best** | |
-| krull | | **best** | |
-| kyustrkr | | **best** | |
-| ladyfrog | | | **best** |
-| ladygolf | | | **best** |
-| lazercmd | | **best** | |
-| leprechn | | | **best** |
-| liberate | | **best** | |
-| looping | | **best** | |
-| lrescue | | **best** | |
-| m660 | | **best** | |
-| magerror | | | **best** |
-| magmax | | **best** | |
-| maniach | | **best** | |
-| marvland | | | **best** |
-| matmania | | **best** | |
-| mayhem | | **best** | |
-| maze | | | **best** |
-| megaforc | | **best** | |
-| megatack | | | **best** |
-| mermaid | | **best** | |
-| metalb | | **best** | |
-| midresbj | | **best** | |
-| mightybj | | | **best** |
-| mk | | **best** | |
-| mk2 | | **best** | |
-| mk3 | | **best** | |
-| monsterb | | **best** | |
-| moonwlkb | | **best** | |
-| mp_gaxe2 | | **best** | |
-| mpatrolw | | **best** | |
-| mshuttle | | | **best** |
-| mtlchamp | | **best** | |
-| mtrap | | | **best** |
-| mutantf | | **best** | |
-| mwarr | | **best** | |
-| mysticri | | **best** | |
-| narc | | **best** | |
-| natodef | | | **best** |
-| natodefa | | | **best** |
-| nbahangt | | **best** | |
-| nbajam | | **best** | |
-| nbajamte | | **best** | |
-| nbbatman | | | **best** |
-| ncv1 | | | **best** |
-| ncv2 | | | **best** |
-| neckneck | | **best** | |
-| netwars | | **best** | |
-| ninclown | | **best** | |
-| ninjaw | | **best** | |
-| nitrobal | | **best** | |
-| nratechu | | | **best** |
-| nslasher | | **best** | |
-| opaopa | | | **best** |
-| openice | | **best** | |
-| ordyne | | **best** | |
-| outrun | | **best** | |
-| pacnchmp | | | **best** |
-| panic | | **best** | |
-| pbaction | | **best** | |
-| peggle | | **best** | |
-| pepper2 | | | **best** |
-| peterpak | | **best** | |
-| phelios | | **best** | |
-| phklad | | | **best** |
-| phpython | | | **best** |
-| pickin | | **best** | |
-| pigout | | **best** | |
-| pigskin | | **best** | |
-| piratetr | | | **best** |
-| pitfight | | **best** | |
-| platoon | | | **best** |
-| playball | | **best** | |
-| polaris | | | **best** |
-| polyplay | | **best** | |
-| potogold | | | **best** |
-| potopoto | | **best** | |
-| powerdrv | | **best** | |
-| powerins | | | **best** |
-| powrplay | | **best** | |
-| prmrsocr | | **best** | |
-| prosoccr | | | **best** |
-| puckpkmn | | **best** | |
-| pulirula | | **best** | |
-| pulsar | | **best** | |
-| puyo | | | **best** |
-| puyopuy2 | | **best** | |
-| puzzli | | **best** | |
-| qix | | | **best** |
-| qix2 | | | **best** |
-| qwak | | **best** | |
-| r2dtank | | | **best** |
-| radarscp | | | **best** |
-| raimais | | | **best** |
-| rainbow | | | **best** |
-| rainbowe | | | **best** |
-| rampage | | **best** | |
-| rampart2p | | | **best** |
-| rbibb | | | **best** |
-| reikaids | | **best** | |
-| relief | | **best** | |
-| ribbit | | **best** | |
-| rimrockn | | **best** | |
-| ringfgt | | **best** | |
-| ringking | | **best** | |
-| ripoff | | **best** | |
-| rjammer | | **best** | |
-| rmpgwt | | **best** | |
-| roadf | | **best** | |
-| robby | | **best** | |
-| robotron | | **best** | |
-| rtypeleo | | **best** | |
-| runaway | | **best** | |
-| rungun | | | **best** |
-| s1945ii | | **best** | |
-| s1945iii | | **best** | |
-| salmndr2 | | **best** | |
-| sauro | | | **best** |
-| sbagmans | | **best** | |
-| sbomberb | | **best** | |
-| sdtennis | | **best** | |
-| senjyo | | **best** | |
-| sexyparo | | **best** | |
-| sfposeid | | **best** | |
-| shangkid | | **best** | |
-| sharkatt | | **best** | |
-| shimpact | | | **best** |
-| shogwarru | | | **best** |
-| shollow | | **best** | |
-| sidetrac | | | **best** |
-| sindbadm | | **best** | |
-| skullxbo | | **best** | |
-| skybump | | **best** | |
-| skydiver | | | **best** |
-| slapshot | | **best** | |
-| smgolf | | | **best** |
-| solarfox | | | **best** |
-| spacecr | | **best** | |
-| spacelnc | | | **best** |
-| spaceod | | **best** | |
-| spaceskr | | | **best** |
-| spacezap | | | **best** |
-| spacfury | | | **best** |
-| sparkz | | **best** | |
-| spcking2 | | **best** | |
-| spdodgeb | | | **best** |
-| spectar | | | **best** |
-| speedbal | | | **best** |
-| sqixu | | | **best** |
-| sslam | | | **best** |
-| ssoldier | | | **best** |
-| stadhero | | **best** | |
-| starcas | | **best** | |
-| starcrus | | | **best** |
-| stargate | | **best** | |
-| starhawk | | | **best** |
-| starlstr | | | **best** |
-| stkclmns | | **best** | |
-| stmblade | | | **best** |
-| stoneba2 | | **best** | |
-| stonebal | | **best** | |
-| strkforc | | | **best** |
-| strnskil | | **best** | |
-| supertnk | | **best** | |
-| suprmrio | | **best** | |
-| supxevs | | | **best** |
-| sxevious | | **best** | |
-| tagteam | | **best** | |
-| talbot | | | **best** |
-| tankbatt | | **best** | |
-| tankbust | | **best** | |
-| tantr | | **best** | |
-| tapper | | **best** | |
-| targ | | | **best** |
-| tbyahhoo | | **best** | |
-| teetert | | | **best** |
-| tehkanwc | | **best** | |
-| tfrceac | | **best** | |
-| tgm2 | | **best** | |
-| tgm2p | | **best** | |
-| thehand | | **best** | |
-| thief | | **best** | |
-| thndfoxu | | **best** | |
-| thunderj | | **best** | |
-| timber | | **best** | |
-| timekill | | **best** | |
-| timetunl | | **best** | |
-| tkdensho | | | **best** |
-| tkoboxng | | | **best** |
-| toggle | | **best** | |
-| tokkae | | **best** | |
-| topgun | | | **best** |
-| troangel | | **best** | |
-| trog | | | **best** |
-| tryout | | | **best** |
-| tstrike | | | **best** |
-| tubep | | **best** | |
-| tutankst | | **best** | |
-| twineag2 | | **best** | |
-| twinhwku | | **best** | |
-| uccops | | **best** | |
-| uccopsar | | **best** | |
-| ultennis | | **best** | |
-| umk3 | | **best** | |
-| valtric | | **best** | |
-| venture | | | **best** |
-| vs10yardu | | | **best** |
-| vsbball | | | **best** |
-| vsgradus | | | **best** |
-| vspinbal | | | **best** |
-| vsskykid | | | **best** |
-| vssoccer | | | **best** |
-| vstennis | | | **best** |
-| vstetris | | | **best** |
-| warrior | | **best** | |
-| warriorb | | **best** | |
-| waterski | | **best** | |
-| wbbc97 | | | **best** |
-| wc90 | | | **best** |
-| wiz | | **best** | |
-| wndrplnt | | **best** | |
-| wow | | **best** | |
-| wrecking | | | **best** |
-| wsf | | **best** | |
-| wtennis | | | **best** |
-| wwfmania | | **best** | |
-| xenophob | | **best** | |
-| xeviousa | | **best** | |
-| xybots | | | **best** |
-| yamyam | | **best** | |
-| zoar | | **best** | |
-| zookeep | | **best** | |
-| zunkyou | | **best** | |
+| Game  | lr-fbneo &#185; | lr-fbneo-neocd &#178; | lr-mame2003 &#178; | lr-mame2010 &#179; |
+| ----- | --------------- |-----------------------| ------------------ | ------------------ |
+| 005 | | | | **best** |
+| 10yard85 | | | | **best** |
+| 3stooges | | | | **best** |
+| 8ballact | | | **best** | |
+| 9ballshtc | | | | **best** |
+| alpine | | | **best** | |
+| arabfgt | | | **best** | |
+| archrivl | | | **best** | |
+| argus | | | **best** | |
+| armora | | | **best** | |
+| astdelux | | | **best** | |
+| asteroid | | | **best** | |
+| astinvad | | | **best** | |
+| astrob | | | **best** | |
+| astrof | | | **best** | |
+| asylum | | | **best** | |
+| attckufo | | | | **best** |
+| bagmans | | | **best** | |
+| ballbros | | | **best** | |
+| balonfgt | | | | **best** |
+| batman | | | **best** | |
+| batmanfr | | | **best** | |
+| bbonk | | | **best** | |
+| beathead | | | **best** | |
+| berzerk | | | **best** | |
+| bioatack | | | **best** | |
+| blasted | | | **best** | |
+| bldwolf | | | **best** | |
+| blocken | | | **best** | |
+| bloodstm | | | **best** | |
+| bnglngby | | | | **best** |
+| bombsa | | | | **best** |
+| bongo | | | | **best** |
+| bonzeadvu | | | | **best** |
+| boogwing | | | **best** | |
+| boomrang | | | **best** | |
+| bootcamp | | | **best** | |
+| borench | | | **best** | |
+| bosco | | | **best** | |
+| boscomd | | | **best** | |
+| botanic | | | | **best** |
+| brapboys | | | | **best** |
+| brapboysj | | | | **best** |
+| brutforc | | | **best** | |
+| btlecity | | | | **best** |
+| btoads | | | **best** | |
+| bubblem | | | **best** | |
+| bubbles | | | **best** | |
+| bubsympu | | | **best** | |
+| buckrog | | | **best** | |
+| butasan | | | **best** | |
+| canyon | | | **best** | |
+| carnival | | | **best** | |
+| carrera | | | | **best** |
+| cbasebal | | | **best** | |
+| ccastlej | | | **best** | |
+| challeng | | | **best** | |
+| champbas | | | **best** | |
+| chboxing | | | **best** | |
+| cheesech | | | **best** | |
+| chinhero | | | **best** | |
+| chwrestl | | | **best** | |
+| ckong | | | **best** | |
+| ckongpt2 | | | | **best** |
+| cluclu | | | | **best** |
+| colony7 | | | **best** | |
+| columns | | | **best** | |
+| columns2 | | | **best** | |
+| compgolf | | | | **best** |
+| cosmica | | | **best** | |
+| cosmicg | | | **best** | |
+| cosmo | | | **best** | |
+| cotton2 | | | **best** | |
+| cottonbm | | | **best** | |
+| countrnb | | | **best** | |
+| cshift | | | **best** | |
+| cstlevna | | | | **best** |
+| curvebal | | | **best** | |
+| cyberb2p | | | **best** | |
+| cyvern | | | **best** | |
+| darius2 | | | **best** | |
+| dassault | | | **best** | |
+| dbldyn | | | **best** | |
+| ddungeon | | | **best** | |
+| deadang | | | **best** | |
+| deadconx | | | **best** | |
+| defender | | | **best** | |
+| demon | | | **best** | |
+| denjinmk | | | **best** | |
+| depthch | | | | **best** |
+| deroon | | | | **best** |
+| dogosokj | | | **best** | |
+| dokidoki | | | | **best** |
+| domino | | | **best** | |
+| dominos | | | **best** | |
+| downtowj | | | **best** | |
+| dragnblz | | | **best** | |
+| drakton | | | | **best** |
+| drifto94 | | | | **best** |
+| drmario | | | | **best** |
+| duckhunt | | | **best** | |
+| dynamski | | | **best** | |
+| elecyoyo | | | **best** | |
+| elevator | | | **best** | |
+| elim2 | | | **best** | |
+| elim4 | | | **best** | |
+| emeralda | | | **best** | |
+| empcity | | | **best** | |
+| enigma2 | | | | **best** |
+| eprom | | | | **best** |
+| espial | | | **best** | |
+| excitebk | | | | **best** |
+| exctscc2 | | | | **best** |
+| exctsccr | | | **best** | |
+| exeriont | | | **best** | |
+| exprraid | | | **best** | |
+| f1dream | | | **best** | |
+| ffightu | | | **best** | |
+| fghthistu | | | | **best** |
+| fieldday | | | **best** | |
+| fishfren | | | | **best** |
+| frenzy | | | **best** | |
+| fspiderb | | | | **best** |
+| ga2 | | | **best** | |
+| gaiapols | | | **best** | |
+| galaga3m | | | **best** | |
+| gigandes | | | **best** | |
+| gladiatr | | | **best** | |
+| gnbarich | | | **best** | |
+| gokuparo | | | **best** | |
+| goonies | | | | **best** |
+| gorf | | | **best** | |
+| gpgolf | | | | **best** |
+| gravitar | | | **best** | |
+| grescue | | | **best** | |
+| grmatch | | | | **best** |
+| gsword | | | | **best** |
+| gtg | | | **best** | |
+| guardian | | | | **best** |
+| gunbird2 | | | **best** | |
+| gunforc2 | | | **best** | |
+| gunforcu | | | **best** | |
+| gunnail | | | **best** | |
+| hardhat | | | | **best** |
+| hardyard | | | **best** | |
+| hattrick | | | **best** | |
+| heberpop | | | **best** | |
+| hero | | | | **best** |
+| hiimpact | | | **best** | |
+| holo | | | **best** | |
+| hoops96 | | | **best** | |
+| hstennis | | | **best** | |
+| hunchbak | | | **best** | |
+| huncholy | | | **best** | |
+| hvysmsh | | | **best** | |
+| hwrace | | | **best** | |
+| hyprdelj | | | **best** | |
+| iceclimb | | | | **best** |
+| ichir | | | | **best** |
+| indytemp | | | **best** | |
+| insector | | | **best** | |
+| invad2ct | | | **best** | |
+| invaddlx | | | **best** | |
+| invinco | | | **best** | |
+| iqblock | | | **best** | |
+| jajamaru | | | | **best** |
+| jin | | | | **best** |
+| jollyjgr | | | | **best** |
+| journey | | | | **best** |
+| joust | | | **best** | |
+| joust2 | | | **best** | |
+| jungleh | | | **best** | |
+| kamikcab | | | **best** | |
+| kaos | | | | **best** |
+| kicknrun | | | **best** | |
+| kikikai | | | **best** | |
+| kikstart | | | **best** | |
+| killcom | | | | **best** |
+| kinst | | | | **best** |
+| kinst2 | | | | **best** |
+| klax | | | **best** | |
+| kram | | | **best** | |
+| krull | | | **best** | |
+| kyustrkr | | | **best** | |
+| ladyfrog | | | | **best** |
+| ladygolf | | | | **best** |
+| lazercmd | | | **best** | |
+| leprechn | | | | **best** |
+| liberate | | | **best** | |
+| looping | | | **best** | |
+| lrescue | | | **best** | |
+| m660 | | | **best** | |
+| magerror | | | | **best** |
+| magmax | | | **best** | |
+| maniach | | | **best** | |
+| marvland | | | | **best** |
+| matmania | | | **best** | |
+| mayhem | | | **best** | |
+| maze | | | | **best** |
+| megaforc | | | **best** | |
+| megatack | | | | **best** |
+| mermaid | | | **best** | |
+| metalb | | | **best** | |
+| midresbj | | | **best** | |
+| mightybj | | | | **best** |
+| mk | | | **best** | |
+| mk2 | | | **best** | |
+| mk3 | | | **best** | |
+| monsterb | | | **best** | |
+| moonwlkb | | | **best** | |
+| mp_gaxe2 | | | **best** | |
+| mpatrolw | | | **best** | |
+| mshuttle | | | | **best** |
+| mtlchamp | | | **best** | |
+| mtrap | | | | **best** |
+| mutantf | | | **best** | |
+| mwarr | | | **best** | |
+| mysticri | | | **best** | |
+| narc | | | **best** | |
+| natodef | | | | **best** |
+| natodefa | | | | **best** |
+| nbahangt | | | **best** | |
+| nbajam | | | **best** | |
+| nbajamte | | | **best** | |
+| nbbatman | | | | **best** |
+| ncv1 | | | | **best** |
+| ncv2 | | | | **best** |
+| neckneck | | | **best** | |
+| netwars | | | **best** | |
+| ninclown | | | **best** | |
+| ninjaw | | | **best** | |
+| nitrobal | | | **best** | |
+| nratechu | | | | **best** |
+| nslasher | | | **best** | |
+| opaopa | | | | **best** |
+| openice | | | **best** | |
+| ordyne | | | **best** | |
+| outrun | | | **best** | |
+| pacnchmp | | | | **best** |
+| panic | | | **best** | |
+| pbaction | | | **best** | |
+| peggle | | | **best** | |
+| pepper2 | | | | **best** |
+| peterpak | | | **best** | |
+| phelios | | | **best** | |
+| phklad | | | | **best** |
+| phpython | | | | **best** |
+| pickin | | | **best** | |
+| pigout | | | **best** | |
+| pigskin | | | **best** | |
+| piratetr | | | | **best** |
+| pitfight | | | **best** | |
+| platoon | | | | **best** |
+| playball | | | **best** | |
+| polaris | | | | **best** |
+| polyplay | | | **best** | |
+| potogold | | | | **best** |
+| potopoto | | | **best** | |
+| powerdrv | | | **best** | |
+| powerins | | | | **best** |
+| powrplay | | | **best** | |
+| prmrsocr | | | **best** | |
+| prosoccr | | | | **best** |
+| puckpkmn | | | **best** | |
+| pulirula | | | **best** | |
+| pulsar | | | **best** | |
+| puyo | | | | **best** |
+| puyopuy2 | | | **best** | |
+| puzzli | | | **best** | |
+| qix | | | | **best** |
+| qix2 | | | | **best** |
+| qwak | | | **best** | |
+| r2dtank | | | | **best** |
+| radarscp | | | | **best** |
+| raimais | | | | **best** |
+| rainbow | | | | **best** |
+| rainbowe | | | | **best** |
+| rampage | | | **best** | |
+| rampart2p | | | | **best** |
+| rbibb | | | | **best** |
+| reikaids | | | **best** | |
+| relief | | | **best** | |
+| ribbit | | | **best** | |
+| rimrockn | | | **best** | |
+| ringfgt | | | **best** | |
+| ringking | | | **best** | |
+| ripoff | | | **best** | |
+| rjammer | | | **best** | |
+| rmpgwt | | | **best** | |
+| roadf | | | **best** | |
+| robby | | | **best** | |
+| robotron | | | **best** | |
+| rtypeleo | | | **best** | |
+| runaway | | | **best** | |
+| rungun | | | | **best** |
+| s1945ii | | | **best** | |
+| s1945iii | | | **best** | |
+| salmndr2 | | | **best** | |
+| sauro | | | | **best** |
+| sbagmans | | | **best** | |
+| sbomberb | | | **best** | |
+| sdtennis | | | **best** | |
+| senjyo | | | **best** | |
+| sexyparo | | | **best** | |
+| sfposeid | | | **best** | |
+| shangkid | | | **best** | |
+| sharkatt | | | **best** | |
+| shimpact | | | | **best** |
+| shogwarru | | | | **best** |
+| shollow | | | **best** | |
+| sidetrac | | | | **best** |
+| sindbadm | | | **best** | |
+| skullxbo | | | **best** | |
+| skybump | | | **best** | |
+| skydiver | | | | **best** |
+| slapshot | | | **best** | |
+| smgolf | | | | **best** |
+| solarfox | | | | **best** |
+| spacecr | | | **best** | |
+| spacelnc | | | | **best** |
+| spaceod | | | **best** | |
+| spaceskr | | | | **best** |
+| spacezap | | | | **best** |
+| spacfury | | | | **best** |
+| sparkz | | | **best** | |
+| spcking2 | | | **best** | |
+| spdodgeb | | | | **best** |
+| spectar | | | | **best** |
+| speedbal | | | | **best** |
+| sqixu | | | | **best** |
+| sslam | | | | **best** |
+| ssoldier | | | | **best** |
+| stadhero | | | **best** | |
+| starcas | | | **best** | |
+| starcrus | | | | **best** |
+| stargate | | | **best** | |
+| starhawk | | | | **best** |
+| starlstr | | | | **best** |
+| stkclmns | | | **best** | |
+| stmblade | | | | **best** |
+| stoneba2 | | | **best** | |
+| stonebal | | | **best** | |
+| strkforc | | | | **best** |
+| strnskil | | | **best** | |
+| supertnk | | | **best** | |
+| suprmrio | | | **best** | |
+| supxevs | | | | **best** |
+| sxevious | | | **best** | |
+| tagteam | | | **best** | |
+| talbot | | | | **best** |
+| tankbatt | | | **best** | |
+| tankbust | | | **best** | |
+| tantr | | | **best** | |
+| tapper | | | **best** | |
+| targ | | | | **best** |
+| tbyahhoo | | | **best** | |
+| teetert | | | | **best** |
+| tehkanwc | | | **best** | |
+| tfrceac | | | **best** | |
+| tgm2 | | | **best** | |
+| tgm2p | | | **best** | |
+| thehand | | | **best** | |
+| thief | | | **best** | |
+| thndfoxu | | | **best** | |
+| thunderj | | | **best** | |
+| timber | | | **best** | |
+| timekill | | | **best** | |
+| timetunl | | | **best** | |
+| tkdensho | | | | **best** |
+| tkoboxng | | | | **best** |
+| toggle | | | **best** | |
+| tokkae | | | **best** | |
+| topgun | | | | **best** |
+| troangel | | | **best** | |
+| trog | | | | **best** |
+| tryout | | | | **best** |
+| tstrike | | | | **best** |
+| tubep | | | **best** | |
+| tutankst | | | **best** | |
+| twineag2 | | | **best** | |
+| twinhwku | | | **best** | |
+| uccops | | | **best** | |
+| uccopsar | | | **best** | |
+| ultennis | | | **best** | |
+| umk3 | | | **best** | |
+| valtric | | | **best** | |
+| venture | | | | **best** |
+| vs10yardu | | | | **best** |
+| vsbball | | | | **best** |
+| vsgradus | | | | **best** |
+| vspinbal | | | | **best** |
+| vsskykid | | | | **best** |
+| vssoccer | | | | **best** |
+| vstennis | | | | **best** |
+| vstetris | | | | **best** |
+| warrior | | | **best** | |
+| warriorb | | | **best** | |
+| waterski | | | **best** | |
+| wbbc97 | | | | **best** |
+| wc90 | | | | **best** |
+| wiz | | | **best** | |
+| wndrplnt | | | **best** | |
+| wow | | | **best** | |
+| wrecking | | | | **best** |
+| wsf | | | **best** | |
+| wtennis | | | | **best** |
+| wwfmania | | | **best** | |
+| xenophob | | | **best** | |
+| xeviousa | | | **best** | |
+| xybots | | | | **best** |
+| yamyam | | | **best** | |
+| zoar | | | **best** | |
+| zookeep | | | **best** | |
+| zunkyou | | | **best** | |
