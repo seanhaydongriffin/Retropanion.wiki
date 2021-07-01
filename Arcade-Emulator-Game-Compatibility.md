@@ -308,6 +308,7 @@
 | rampage | | | **best** | |
 | rampart2p | | | | **best** |
 | rbibb | | | | **best** |
+| rbtapper | | | | **best** |
 | reikaids | | | **best** | |
 | relief | | | **best** | |
 | ribbit | | | **best** | |
