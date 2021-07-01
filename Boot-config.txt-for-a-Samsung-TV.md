@@ -1,9 +1,9 @@
 
-\# uncomment below for samsung TV
-hdmi_drive=2
+    \# uncomment below for samsung TV
+    hdmi_drive=2
 
-\# uncomment if you get no picture on HDMI for a default \x22safe\x22 mode
-\#hdmi_safe=1
+    \# uncomment if you get no picture on HDMI for a default \x22safe\x22 mode
+    \#hdmi_safe=1
 
 \# uncomment this if your display has a black border of unused pixels visible
 \# and your display can output without overscan
