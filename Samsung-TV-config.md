@@ -13,7 +13,7 @@ To set the HDMI source type, on the TV select **Source** -> **HDMI** -> **Edit**
 The following settings are critical to making the RetroPie work on a Samsung TV.  These settings should be applied to /boot/config.txt.
 
     # uncomment below for samsung TV
-    **hdmi_drive**=2
+    hdmi_drive=2
 
     # uncomment if you get no picture on HDMI for a default \x22safe\x22 mode
     #hdmi_safe=1
