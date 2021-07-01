@@ -1,4 +1,4 @@
-    \# uncomment below for samsung TV
+    # uncomment below for samsung TV
     hdmi_drive=2
 
     \# uncomment if you get no picture on HDMI for a default \x22safe\x22 mode
