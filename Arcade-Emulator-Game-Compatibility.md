@@ -267,6 +267,7 @@
 | outrun | | | **best** | |
 | pacnchmp | | | | **best** |
 | panic | | | **best** | |
+| paperboy | | | **best** | |
 | pbaction | | | **best** | |
 | peggle | | | **best** | |
 | pepper2 | | | | **best** |
