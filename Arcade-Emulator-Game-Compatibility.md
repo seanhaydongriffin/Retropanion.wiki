@@ -4,9 +4,10 @@
 
 | Emulator | Resolution | Build | Notes |
 | -------- | ---------- | ------| ----- |
-| lr-fbneo * | 640x480 @ 60 Hz | 23 May 2021 via source | |
-| lr-mame2003 | 640x480 @ 60 Hz | 23 May 2021 via source | |
-| lr-mame2010 | 640x480 @ 60 Hz | 23 May 2021 via source | |
+| lr-fbneo * | 1280x1024 @ 60 Hz | 23 May 2021 via source | |
+| lr-fbneo-neocd | 1280x1024 @ 60 Hz | 23 May 2021 via source | |
+| lr-mame2003 | 1280x1024 @ 60 Hz | 23 May 2021 via source | |
+| lr-mame2010 | 1280x1024 @ 60 Hz | 23 May 2021 via source | |
 
 \* default
 
