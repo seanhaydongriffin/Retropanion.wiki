@@ -2,18 +2,18 @@
 
 On a Samsung 4K UHD TV the resolution set is controlled by the device type set for the HDMI port used.
 
-Always ensure the HDMI source type is set to "PC".  This will ensure the hdmi_group and hdmi_mode settings in config.txt (below) are honoured.
+Always ensure the HDMI source type is set to "**PC**".  This will ensure the hdmi_group and hdmi_mode settings in config.txt (below) are honoured.
 
-Do not set the HDMI source type to "Console" or the TV's full UHD resolution of 3840 x 2160 pixels will be enforced.
+Do not set the HDMI source type to "**Console**" or the TV's full UHD resolution of 3840 x 2160 pixels will be enforced.
 
-To set the HDMI source type, on the TV select Source -> HDMI -> Edit (arrow up)
+To set the HDMI source type, on the TV select **Source** -> **HDMI** -> **Edit** (arrow up)
 
 # Boot Config to support a Samsung TV
 
 The following settings are critical to making the RetroPie work on a Samsung TV.  These settings should be applied to /boot/config.txt.
 
     # uncomment below for samsung TV
-    hdmi_drive=2
+    **hdmi_drive**=2
 
     # uncomment if you get no picture on HDMI for a default \x22safe\x22 mode
     #hdmi_safe=1
