@@ -239,7 +239,7 @@
 | mrdrillr | | | **best** | |
 | mshuttle | | | | **best** |
 | mtlchamp | | | **best** | |
-| mtrap | | | | **best** |
+| mtrap | | | **best** | |
 | mutantf | | | **best** | |
 | mwarr | | | **best** | |
 | mysticri | | | **best** | |
