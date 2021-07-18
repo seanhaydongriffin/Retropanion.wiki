@@ -298,6 +298,7 @@
 | puyo | | | | **best** |
 | puyopuy2 | | | **best** | |
 | puzzli | | | **best** | |
+| pyros | | | **best** | |
 | qix | | | | **best** |
 | qix2 | | | | **best** |
 | qwak | | | **best** | |
