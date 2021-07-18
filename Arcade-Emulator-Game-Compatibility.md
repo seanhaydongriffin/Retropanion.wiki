@@ -99,7 +99,7 @@
 | cottonbm | | | **best** | |
 | countrnb | | | **best** | |
 | cshift | | | **best** | |
-| cstlevna | | | | **best** |
+| cstlevna | | | **best** | |
 | curvebal | | | **best** | |
 | cyberb2p | | | **best** | |
 | cyvern | | | **best** | |
