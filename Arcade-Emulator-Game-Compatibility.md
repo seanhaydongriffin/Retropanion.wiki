@@ -134,7 +134,7 @@
 | enigma2 | | | | **best** |
 | eprom | | | | **best** |
 | espial | | | **best** | |
-| excitebk | | | | **best** |
+| excitebk | | | **best** | |
 | exctscc2 | | | | **best** |
 | exctsccr | | | **best** | |
 | exeriont | | | **best** | |
