@@ -271,7 +271,7 @@
 | paperboy | | | **best** | |
 | pbaction | | | **best** | |
 | peggle | | | **best** | |
-| pepper2 | | | | **best** |
+| pepper2 | | | **best** | |
 | peterpak | | | **best** | |
 | phelios | | | **best** | |
 | phklad | | | | **best** |
