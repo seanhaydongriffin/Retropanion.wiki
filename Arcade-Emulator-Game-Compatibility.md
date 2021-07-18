@@ -34,7 +34,6 @@
 | archrivl | | | **best** | |
 | argus | | | **best** | |
 | armora | | | **best** | |
-| astdelux | | | **best** | |
 | asteroid | | | **best** | |
 | astinvad | | | **best** | |
 | astrob | | | **best** | |
